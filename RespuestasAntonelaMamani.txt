@@ -1,0 +1,1 @@
+¿cuales son los estados de archivo em git? staging, modified, commited
